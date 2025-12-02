@@ -1,22 +1,22 @@
-# 📦 Sistema de Gestión de Inventario
+# Sistema de Gestión de Inventario
 
 Sistema completo de gestión de inventario desarrollado en Python con SQLite, implementando una arquitectura de tres capas.
 
-## 🚀 Características
+## Características
 
-- ✅ CRUD completo de productos (Crear, Leer, Actualizar, Eliminar)
-- 🔍 Búsqueda por nombre y categoría
-- 📊 Gestión de stock con cantidades y precios
-- 💾 Base de datos SQLite
-- 🏗️ Arquitectura en tres capas (Presentación, Lógica, Persistencia)
-- 🔄 Sistema de migración automática de base de datos
+- CRUD completo de productos (Crear, Leer, Actualizar, Eliminar)
+- Búsqueda por nombre y categoría
+- Gestión de stock con cantidades y precios
+- Base de datos SQLite
+- Arquitectura en tres capas (Presentación, Lógica, Persistencia)
+- Sistema de migración automática de base de datos
 
-## 📋 Requisitos
+## Requisitos
 
 - Python 3.7 o superior
 - SQLite3 (incluido en Python)
 
-## 🛠️ Instalación
+## Instalación
 
 1. Clona el repositorio:
 ```bash
@@ -35,7 +35,7 @@ source venv/bin/activate  # En Windows: venv\Scripts\activate
 python main.py
 ```
 
-## 📁 Estructura del Proyecto
+## Estructura del Proyecto
 
 ```
 inventario-talentotech-python-2025/
@@ -49,7 +49,7 @@ inventario-talentotech-python-2025/
 └── .gitignore      # Archivos ignorados por Git
 ```
 
-## 💡 Uso
+## Uso
 
 El sistema presenta un menú interactivo con las siguientes opciones:
 
@@ -60,7 +60,7 @@ El sistema presenta un menú interactivo con las siguientes opciones:
 5. **Eliminar Producto**: Elimina un producto del inventario
 6. **Salir**: Cierra la aplicación
 
-## 🏛️ Arquitectura
+## Arquitectura
 
 El proyecto sigue una arquitectura de tres capas:
 
@@ -68,7 +68,7 @@ El proyecto sigue una arquitectura de tres capas:
 - **Capa de Lógica** (`logica.py`): Contiene las reglas de negocio y validaciones
 - **Capa de Persistencia** (`db.py`): Gestiona la base de datos SQLite
 
-## 📊 Base de Datos
+## Base de Datos
 
 La tabla `productos` contiene los siguientes campos:
 - `id`: Identificador único (autoincremental)
@@ -79,11 +79,11 @@ La tabla `productos` contiene los siguientes campos:
 - `categoria`: Categoría del producto
 - `fecha_hora`: Fecha y hora de registro
 
-## 🔄 Migración de Base de Datos
+## Migración de Base de Datos
 
 El sistema incluye un mecanismo automático de migración que actualiza la estructura de la base de datos si usabas una versión anterior, agregando los campos `descripcion` y `categoria` sin perder datos existentes.
 
-## 🤝 Contribuciones
+## Contribuciones
 
 Las contribuciones son bienvenidas. Por favor:
 
@@ -93,18 +93,18 @@ Las contribuciones son bienvenidas. Por favor:
 4. Push a la rama (`git push origin feature/nueva-funcionalidad`)
 5. Abre un Pull Request
 
-## 📝 Licencia
+## Licencia
 
 Este proyecto es de código abierto y está disponible bajo la Licencia MIT.
 
-## ✨ Autor
+## Autor
 
 **Daniel Herrera**
 - GitHub: [@DHerrera85](https://github.com/DHerrera85)
 
 Proyecto desarrollado como parte del programa Talento Tech - Python 2025
 
-## 🔗 Enlaces
+## Enlaces
 
 - [Repositorio en GitHub](https://github.com/DHerrera85/inventario-talentotech-python-2025)
 - [Reportar un problema](https://github.com/DHerrera85/inventario-talentotech-python-2025/issues)
