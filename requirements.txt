@@ -1,0 +1,4 @@
+# No se requieren dependencias externas
+# El proyecto usa solo bibliotecas estándar de Python:
+# - sqlite3 (incluida en Python)
+# - datetime (incluida en Python)
