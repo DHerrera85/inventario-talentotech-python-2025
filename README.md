@@ -49,41 +49,6 @@ Organicé el código en tres capas bien diferenciadas:
 - **Capa de Lógica** (`logica.py`): Contiene las reglas de negocio y validaciones
 - **Capa de Persistencia** (`db.py`): Gestiona la conexión y operaciones con SQLite
 
-## Estructura de Archivos
-
-```
-Proyecto Final - Inventario/
-│
-├── db.py           # Capa de persistencia
-├── logica.py       # Capa de lógica de negocio
-├── interfaz.py     # Capa de presentación
-├── main.py         # Punto de entrada
-├── README.md       # Este archivo
-├── requirements.txt
-└── .gitignore
-```
-
-## Instalación y Uso
-
-1. Clonar el repositorio:
-```bash
-git clone https://github.com/DHerrera85/inventario-talentotech-python-2025.git
-cd inventario-talentotech-python-2025
-```
-
-2. Ejecutar el programa:
-```bash
-python main.py
-```
-
-## Características Adicionales
-
-- **Sistema de migración automática**: Si se detecta una versión anterior de la base de datos, se actualiza automáticamente sin perder datos
-- **Código bien documentado**: Incluí comentarios explicativos en las partes clave del código
-- **Código modular**: Utilicé funciones para separar la lógica y facilitar el mantenimiento
-- **Validaciones**: Implementé validaciones para evitar errores de entrada de datos
-
-
 ## Autor
 
 **Daniel Herrera**
